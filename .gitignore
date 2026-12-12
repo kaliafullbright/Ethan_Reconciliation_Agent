@@ -1,0 +1,25 @@
+# Secrets: NEVER commit these
+.env
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
+
+# Files the app creates while running
+uploads/
+exceptions_report.xlsx
+data/exceptions_report.xlsx
+
+# Note: faiss_index/ is NOT ignored on purpose.
+# The deployed app needs it, so it must be committed.
